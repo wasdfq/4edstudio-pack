@@ -1,0 +1,15 @@
+{
+  "packVersion": "1.0.0",
+  "generatedAt": "2026-12-29T13:20:00.000Z",
+  "managedDirs": [
+    "mods"
+  ],
+  "preservedPaths": [
+    "options.txt",
+    "resourcepacks",
+    "shaderpacks",
+    "screenshots",
+    "saves"
+  ],
+  "files": []
+}

@@ -1,0 +1,49 @@
+{
+  "projectName": "Project 4Edstudio",
+  "server": {
+    "name": "Project 4Edstudio RP",
+    "host": "play.4edstudio.example",
+    "port": 25565,
+    "pinToServerList": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "กำลังอัปเดตแพตช์ใหม่ กรุณารอสักครู่",
+    "allowedNames": []
+  },
+  "runtime": {
+    "minecraftVersion": "1.20.1",
+    "modLoader": "fabric",
+    "loaderVersion": "0.16.9",
+    "javaVersion": 17
+  },
+  "manifestUrl": "https://raw.githubusercontent.com/wasdfq/4edstudio-pack/main/manifest.json",
+  "theme": {
+    "accentColor": "#E34DA8",
+    "heroImageUrl": ""
+  },
+  "links": {
+    "discord": "",
+    "rules": "",
+    "website": ""
+  },
+  "discordRpc": {
+    "enabled": true,
+    "clientId": "",
+    "details": "Project 4Edstudio",
+    "state": "Roleplay Server"
+  },
+  "crashReport": {
+    "webhookUrl": ""
+  },
+  "news": [
+    {
+      "id": "welcome",
+      "title": "ยินดีต้อนรับสู่ Project 4Edstudio",
+      "date": "2026-12-29",
+      "tag": "Announcement",
+      "summary": "พร้อมเชื่อมต่อกับเซิร์ฟเวอร์ Roleplay แล้ว กด Sync & Play เพื่อเริ่มเล่นได้เลย",
+      "url": ""
+    }
+  ]
+}
