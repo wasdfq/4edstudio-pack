@@ -26,5 +26,12 @@
         "size":  38546684,
         "policy":  "sync",
         "url":  "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+    },
+    {
+        "path":  "mods/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+        "sha256":  "b4ef5f352133071185d479781a351ec8492fe4fa379337c8cff364605f9af4b0",
+        "size":  404421,
+        "policy":  "sync",
+        "url":  "https://cdn.modrinth.com/data/v3CYg2V9/versions/rmsy6SzJ/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar"
     }
 ]
