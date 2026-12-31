@@ -1,1 +1,30 @@
-[]
+[
+    {
+        "path":  "mods/fabric-api-0.92.6+1.20.1.jar",
+        "sha256":  "0ece50476da3692111ab04b75945c5458e70d98cd069eefc044ab3e57977deeb",
+        "size":  2107873,
+        "policy":  "sync",
+        "url":  "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar"
+    },
+    {
+        "path":  "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+        "sha256":  "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6",
+        "size":  892067,
+        "policy":  "sync",
+        "url":  "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+    },
+    {
+        "path":  "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+        "sha256":  "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7",
+        "size":  39696,
+        "policy":  "sync",
+        "url":  "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+    },
+    {
+        "path":  "mods/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+        "sha256":  "7ccaaa8c8bee7f167c064b9a11845562ac70153cf43624e0333ed4a69094b86e",
+        "size":  38546684,
+        "policy":  "sync",
+        "url":  "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+    }
+]

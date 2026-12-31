@@ -1,8 +1,10 @@
 {
-  "packVersion": "1.0.0",
-  "generatedAt": "2026-12-29T13:20:00.000Z",
+  "packVersion": "1.0.1",
+  "generatedAt": "2026-12-31T08:06:14.567Z",
   "managedDirs": [
-    "mods"
+    "mods",
+    "config/fancymenu/customization",
+    "config/fancymenu/assets"
   ],
   "preservedPaths": [
     "options.txt",
@@ -11,5 +13,111 @@
     "screenshots",
     "saves"
   ],
-  "files": []
+  "files": [
+    {
+      "path": "config/fancymenu/assets/4ed_brand_lockup.png",
+      "sha256": "7809cb91ecff50666aa64408277e45121fde8d6fc3db44b70c343ab2e8131fdb",
+      "size": 41435,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__4ed_brand_lockup-c92a4ecd.png"
+    },
+    {
+      "path": "config/fancymenu/assets/bg_dark.png",
+      "sha256": "d4185ff8b8f52af2e97382ed4b4518638365ff89be93a8105a219e0ffbdc27c4",
+      "size": 99942,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__bg_dark-99025a9f.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_half_hover.png",
+      "sha256": "bbc8c48b7efce3d60a1e992cc5d323e3dcd986d01268bae7b87a6838e7175dc5",
+      "size": 902,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_dark_half_hover-e8ad30fd.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_half_normal.png",
+      "sha256": "595c5e50f62901da1f43b7f75d7c82bccc4c566726b3fa36b73451d9c2dcc2f7",
+      "size": 634,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_dark_half_normal-d499480a.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_hover.png",
+      "sha256": "c9be09f339da59494f0a0371a85b87098b08e0bc75a98b3c2a0edfd75bf54320",
+      "size": 980,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_dark_hover-ba256b28.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_dark_normal.png",
+      "sha256": "b6f4a9be411bdfda2f9369a8aab340a8bcbeef5dd726837030fe17162b8132d7",
+      "size": 739,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_dark_normal-7b36ed7f.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_primary_hover.png",
+      "sha256": "4b84d0c141900565d7847fafe3cc32cb0cc611b5cc4fa18a3132034a8ebb4f8e",
+      "size": 8892,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_primary_hover-2f63481b.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_primary_normal.png",
+      "sha256": "0bc6a671e2e451edb8c12f5e7c068e084dd3272b7e3b8a9bc6f61520245588bd",
+      "size": 8908,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__assets__btn_primary_normal-fab292eb.png"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "sha256": "d6959e42a3b48b6e791da6ce8dbeb25d6796f7eb5dee672599f3d212ea1de75b",
+      "size": 54,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__customizablemenus-7ad516ff.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "sha256": "89ae166455c2bfdeb2c9e54a2aaec17cd8d82630a5d44ca95759dee1d651622f",
+      "size": 15336,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__customization__title_screen_layout-4eda34f1.txt"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "sha256": "7c09d993238fc2736dcc65dd50a569ee16d1f14e76cff12628a92ce57db0ba14",
+      "size": 406,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.1/config__fancymenu__options-f425543f.txt"
+    },
+    {
+      "path": "mods/fabric-api-0.92.6+1.20.1.jar",
+      "sha256": "0ece50476da3692111ab04b75945c5458e70d98cd069eefc044ab3e57977deeb",
+      "size": 2107873,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar"
+    },
+    {
+      "path": "mods/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+      "sha256": "7ccaaa8c8bee7f167c064b9a11845562ac70153cf43624e0333ed4a69094b86e",
+      "size": 38546684,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+    },
+    {
+      "path": "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+      "sha256": "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6",
+      "size": 892067,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+    },
+    {
+      "path": "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+      "sha256": "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7",
+      "size": 39696,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+    }
+  ]
 }

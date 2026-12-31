@@ -14,7 +14,7 @@
   "runtime": {
     "minecraftVersion": "1.20.1",
     "modLoader": "fabric",
-    "loaderVersion": "0.16.9",
+    "loaderVersion": "0.16.14",
     "javaVersion": 17
   },
   "manifestUrl": "https://raw.githubusercontent.com/wasdfq/4edstudio-pack/main/manifest.json",

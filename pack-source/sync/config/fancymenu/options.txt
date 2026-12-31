@@ -1,0 +1,18 @@
+##[general]
+
+S:default_gui_scale = '-1';
+B:show_welcome_screen = 'false';
+B:play_vanilla_menu_music = 'true';
+B:show_custom_window_icon = 'true';
+S:custom_window_title = 'Project 4Edstudio';
+
+##[customization]
+
+B:modpack_mode = 'true';
+B:show_customization_overlay = 'false';
+B:advanced_customization_mode = 'false';
+B:show_layout_editor_grid = 'false';
+
+##[debug_overlay]
+
+B:show_debug_overlay = 'false';
