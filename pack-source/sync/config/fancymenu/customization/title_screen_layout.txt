@@ -54,7 +54,7 @@ element {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 16
-  y = -102
+  y = -88
   width = 160
   height = 41
   stretch_x = false
@@ -94,7 +94,7 @@ element {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 16
-  y = -46
+  y = -32
   width = 160
   height = 24
   stretch_x = false
@@ -111,66 +111,17 @@ element {
   in_editor_color = #FFC800FF
 }
 
-element {
-  interactable = false
-  source = §d● §7play.4edstudio.example
-  source_mode = direct
-  shadow = false
-  scale = 0.85
-  base_color = #8A8A94FF
-  text_border = 2
-  line_spacing = 2
-  enable_scrolling = false
-  auto_line_wrapping = true
-  remove_html_breaks = true
-  code_block_single_color = #737373FF
-  code_block_multi_color = #565656FF
-  headline_line_color = #A9A9A9FF
-  separation_line_color = #A9A9A9FF
-  hyperlink_color = #0771FCFF
-  quote_color = #818181FF
-  quote_indent = 8.0
-  quote_italic = false
-  bullet_list_dot_color = #A9A9A9FF
-  bullet_list_indent = 8.0
-  bullet_list_spacing = 3.0
-  parse_markdown = false
-  element_type = text_v2
-  instance_identifier = 4ed-server-ip-label
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in = false
-  fade_in_speed = 1.0
-  anchor_point = mid-left
-  x = 16
-  y = -15
-  width = 160
-  height = 14
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_meta = [loading_requirement_container_meta:4ed-req-ip]
-  [loading_requirement_container_meta:4ed-req-ip] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-}
-
 vanilla_button {
   button_element_executable_block_identifier = 4ed-vb-sp
   [executable_block:4ed-vb-sp][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/btn_dark_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/btn_dark_hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_sp_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_sp_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = §fSingleplayer
+  label = 
   navigatable = true
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_singleplayer_button
@@ -180,7 +131,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 16
-  y = 6
+  y = 2
   width = 160
   height = 20
   stretch_x = false
@@ -200,14 +151,14 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 4ed-vb-mp
   [executable_block:4ed-vb-mp][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/btn_dark_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/btn_dark_hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_mp_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_mp_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = §fMultiplayer
+  label = 
   navigatable = true
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
@@ -217,7 +168,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 16
-  y = 30
+  y = 27
   width = 160
   height = 20
   stretch_x = false
@@ -237,14 +188,14 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 4ed-vb-opt
   [executable_block:4ed-vb-opt][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/btn_dark_half_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/btn_dark_half_hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_opt_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_opt_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = §7Options
+  label = 
   navigatable = true
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
@@ -254,7 +205,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 16
-  y = 58
+  y = 54
   width = 77
   height = 20
   stretch_x = false
@@ -274,14 +225,14 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 4ed-vb-quit
   [executable_block:4ed-vb-quit][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/btn_dark_half_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/btn_dark_half_hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_quit_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_quit_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = §7Quit
+  label = 
   navigatable = true
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_quit_button
@@ -291,7 +242,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-left
   x = 99
-  y = 58
+  y = 54
   width = 77
   height = 20
   stretch_x = false
