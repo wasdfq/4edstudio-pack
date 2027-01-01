@@ -1,6 +1,6 @@
 {
-  "packVersion": "1.0.3",
-  "generatedAt": "2026-12-31T08:58:52.467Z",
+  "packVersion": "2.0.0",
+  "generatedAt": "2027-01-01T07:04:03.554Z",
   "managedDirs": [
     "mods",
     "config/fancymenu/customization",
@@ -19,147 +19,301 @@
       "sha256": "7809cb91ecff50666aa64408277e45121fde8d6fc3db44b70c343ab2e8131fdb",
       "size": 41435,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__4ed_brand_lockup-c92a4ecd.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__4ed_brand_lockup-c92a4ecd.png"
     },
     {
       "path": "config/fancymenu/assets/bg_dark.png",
-      "sha256": "d4185ff8b8f52af2e97382ed4b4518638365ff89be93a8105a219e0ffbdc27c4",
-      "size": 99942,
+      "sha256": "39d8a8dcba5627ecf1fff845cfd70b15300954d37c1fccc2feabb34b32dd0c1b",
+      "size": 100103,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__bg_dark-99025a9f.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__bg_dark-99025a9f.png"
     },
     {
       "path": "config/fancymenu/assets/btn_mp_hover.png",
       "sha256": "8d48b54b6bede3d2876e4e540181cb03c53625cd69682f59087fef79be0b1c90",
       "size": 5148,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_mp_hover-4320b83c.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_mp_hover-4320b83c.png"
     },
     {
       "path": "config/fancymenu/assets/btn_mp_normal.png",
       "sha256": "d0cc2936bd23a717543a9bc18b8b92fb33f6014bbbac2e79d1ef671248b373d6",
       "size": 4956,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_mp_normal-7092e635.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_mp_normal-7092e635.png"
     },
     {
       "path": "config/fancymenu/assets/btn_opt_hover.png",
       "sha256": "5aa94f61c02cca62347f95ed31fe17cc7223060bcf016b11016789818bbe39de",
       "size": 4112,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_opt_hover-e268c50d.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_opt_hover-e268c50d.png"
     },
     {
       "path": "config/fancymenu/assets/btn_opt_normal.png",
       "sha256": "67c79e2da5c7ba16ceacaa83f6842c6b01b80b88d6bf24d2cdd3c65443c7b2e3",
       "size": 3921,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_opt_normal-0a036fd9.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_opt_normal-0a036fd9.png"
     },
     {
       "path": "config/fancymenu/assets/btn_primary_hover.png",
       "sha256": "66d1e1fed6c74a44b6033804a67f3caee1e4cd91e7a896c9508e34f2a9a8f9ed",
       "size": 6371,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_primary_hover-2f63481b.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_primary_hover-2f63481b.png"
     },
     {
       "path": "config/fancymenu/assets/btn_primary_normal.png",
       "sha256": "534515d345bbc084da3b2458a8201d007fb50b6a3f390a02b235e230a5bfaac6",
       "size": 6505,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_primary_normal-fab292eb.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_primary_normal-fab292eb.png"
     },
     {
       "path": "config/fancymenu/assets/btn_quit_hover.png",
       "sha256": "2cd59510e242f63281caf1045f132db80806677050af9648986da6f873ab9742",
       "size": 2835,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_quit_hover-a7edd22e.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_quit_hover-a7edd22e.png"
     },
     {
       "path": "config/fancymenu/assets/btn_quit_normal.png",
       "sha256": "b2e5d68a8b5592d5313635432ba1308c137a16bb71a51af95d5232913d9b5e40",
       "size": 2570,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_quit_normal-0fe46e42.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_quit_normal-0fe46e42.png"
     },
     {
       "path": "config/fancymenu/assets/btn_sp_hover.png",
       "sha256": "1d8ad20444136cc3693a6da3b0d1399603dfbe5cedf650f53e2cd7bd8369cf56",
       "size": 5432,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_sp_hover-7a279c40.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_sp_hover-7a279c40.png"
     },
     {
       "path": "config/fancymenu/assets/btn_sp_normal.png",
       "sha256": "a4b0d871785ee1dc5be535810aa02a4cecac2f86efac2acc149f8dd29084f0eb",
       "size": 5241,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__assets__btn_sp_normal-d432a1a5.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_sp_normal-d432a1a5.png"
     },
     {
       "path": "config/fancymenu/customizablemenus.txt",
-      "sha256": "d6959e42a3b48b6e791da6ce8dbeb25d6796f7eb5dee672599f3d212ea1de75b",
-      "size": 54,
+      "sha256": "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa",
+      "size": 75,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__customizablemenus-7ad516ff.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customizablemenus-7ad516ff.txt"
     },
     {
       "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
       "sha256": "62344e87fcdea0498a4f93535064ebf5c3283bebfadc79782eb8b1d0de21bb4c",
       "size": 4133,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__customization__drippy_loading_overlay_layout-032665a6.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customization__drippy_loading_overlay_layout-032665a6.txt"
     },
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "03d497ff25dc33e1b57736a31decb8e2b4b9a99bb75ba39811cd7f8a37a15e1f",
-      "size": 13951,
+      "sha256": "64ff9b9c4c42eae398f9d35ef429ec4b51e811bc915b790e1a1bbe7088c5ff28",
+      "size": 14845,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__customization__title_screen_layout-4eda34f1.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customization__title_screen_layout-4eda34f1.txt"
     },
     {
       "path": "config/fancymenu/options.txt",
       "sha256": "7c09d993238fc2736dcc65dd50a569ee16d1f14e76cff12628a92ce57db0ba14",
       "size": 406,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-1.0.3/config__fancymenu__options-f425543f.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__options-f425543f.txt"
     },
     {
-      "path": "mods/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
-      "sha256": "b4ef5f352133071185d479781a351ec8492fe4fa379337c8cff364605f9af4b0",
-      "size": 404421,
+      "path": "mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar",
+      "sha256": "053e003d136876bbde786a701e504495a47e48cf3cd176d2ab29120ce99d92d2",
+      "size": 1977667,
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/rmsy6SzJ/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar"
+      "url": "https://cdn.modrinth.com/data/9dzLWnmZ/versions/bCB7PwmA/Camerapture-1.10.12%2Bmc1.21.1-neoforge.jar"
     },
     {
-      "path": "mods/fabric-api-0.92.6+1.20.1.jar",
-      "sha256": "0ece50476da3692111ab04b75945c5458e70d98cd069eefc044ab3e57977deeb",
-      "size": 2107873,
+      "path": "mods/carryon-neoforge-1.21.1-2.2.8.jar",
+      "sha256": "de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8",
+      "size": 370879,
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar"
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar"
     },
     {
-      "path": "mods/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
-      "sha256": "7ccaaa8c8bee7f167c064b9a11845562ac70153cf43624e0333ed4a69094b86e",
-      "size": 38546684,
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "sha256": "680848c9288935d4458524b98bff0114dd46827e0938734dcb64190bb1b204cf",
+      "size": 1245678,
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
     },
     {
-      "path": "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar",
-      "sha256": "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6",
-      "size": 892067,
+      "path": "mods/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
+      "sha256": "5aaeb63414a6d4442b4dee2ae827947987e9331bd1d65bc7736672e10d629ef2",
+      "size": 281063,
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/izSIyH5o/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar"
     },
     {
-      "path": "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
-      "sha256": "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7",
-      "size": 39696,
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
+      "size": 1526850,
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/epic-fight-21.18.0-mc1.21.1-neoforge.jar",
+      "sha256": "b6437157657c6f2b1152acd5ea002b2324960156f6e55e157ff6aa53fe2578dd",
+      "size": 9094263,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/1iMaJrgO/epic-fight-21.18.0-mc1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/epic_fight_avalon-neoforge1.21.1-21.12.6.2.jar",
+      "sha256": "19d94b54150db2ed84edd92d77e7d0a58a1bae4fe18fecaf889b09b0ca72471b",
+      "size": 667048,
+      "policy": "sync",
+      "url": "https://mediafilez.forgecdn.net/files/7420/442/epic_fight_avalon-neoforge1.21.1-21.12.6.2.jar"
+    },
+    {
+      "path": "mods/everyxhotpot-2.0.5-1.21Neo-TeaCon2024.jar",
+      "sha256": "62d17524cee8dfcd48191c26d18a41d801e0058e08106252003cc688b6250f15",
+      "size": 3370045,
+      "policy": "sync",
+      "url": "https://mediafilez.forgecdn.net/files/6310/309/everyxhotpot-2.0.5-1.21Neo-TeaCon2024.jar"
+    },
+    {
+      "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+      "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+      "size": 37876692,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.5.jar",
+      "sha256": "1c99550352c57a5a2f4ed90252d176fe99b2ccc44b85e3969a9f732e97912f05",
+      "size": 3185634,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/xd71usVs/FarmersDelight-1.21.1-1.3.5.jar"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "size": 121559,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "path": "mods/figura-0.1.6+1.21.1-neoforge-mc.jar",
+      "sha256": "f379147b52953e8013c27ee5b9d1552618b649f80a0cbe974ed0c6e8de89515c",
+      "size": 2253181,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/s9gIPDom/versions/AvgeQoZm/figura-0.1.6%2B1.21.1-neoforge-mc.jar"
+    },
+    {
+      "path": "mods/figuraextrafight-0.0.41-neoforge+1.21.1.jar",
+      "sha256": "ef74c914a0d2c00dafbcf6202a864bab62dce552be93295f9c8a57b69d119739",
+      "size": 42594,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AL0pBloV/versions/rrVikds5/figuraextrafight-0.0.41-neoforge%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/invincible-21.15.8.2-mc1.21.1-neoforge.jar",
+      "sha256": "59ecde959881f679c3c2d94771d44e5e5376bfd8b1a144288063f4deb2b8c9f5",
+      "size": 245153,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/cdaWrTra/versions/kQ8bnlol/invincible-21.15.8.2-mc1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "size": 2540723,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "size": 618842,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+      "size": 774220,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/magicskin-1.0.0+1.21.1-neoforge.jar",
+      "sha256": "d26764974728d2e7761091273f22a019fd1481eca3943a6fe70dc10474aeddf4",
+      "size": 374058,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Jk3QrUwG/versions/JjSQjFRe/magicskin-1.0.0%2B1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+      "size": 36096,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.29.2+mc1.21.1.jar",
+      "sha256": "6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d",
+      "size": 633044,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/plasmovoice-neoforge-1.21.1-2.2.2.jar",
+      "sha256": "696f8dc48b059cc0ea249e6b0024760c8e8f915c40ebcdd3dbfd260b90a97d4f",
+      "size": 14479641,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1bZhdhsH/versions/uWbxIkkO/plasmovoice-neoforge-1.21.1-2.2.2.jar"
+    },
+    {
+      "path": "mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa",
+      "size": 5307904,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+    },
+    {
+      "path": "mods/pv-addon-soundphysics-1.1.2.jar",
+      "sha256": "cd7af450fbc5612674149476b8142392a8040f3961c222c653ecfd6f13f81615",
+      "size": 16176,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/K1y8brkJ/versions/kmyhU2jp/pv-addon-soundphysics-1.1.2.jar"
+    },
+    {
+      "path": "mods/simplehealthbar-neoforge-2.0+1.21.1.jar",
+      "sha256": "8b1ade454d893136968747859972ed5cf300fb1ee064ef9b3913876476c3e7f9",
+      "size": 47068,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/mUkrhMZ1/versions/n3XYJydA/simplehealthbar-neoforge-2.0%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+      "size": 483383,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+      "size": 1298426,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "sha256": "b3c3e6b55b0783eb3f7adeabdc87c44454bf86b849fb9c0e2062952702c86b14",
+      "size": 207659,
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
     }
   ]
 }
