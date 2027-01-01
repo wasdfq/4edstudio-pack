@@ -1,6 +1,6 @@
 {
-  "packVersion": "2.0.0",
-  "generatedAt": "2027-01-01T07:04:03.554Z",
+  "packVersion": "2.0.1",
+  "generatedAt": "2027-01-01T07:10:20.359Z",
   "managedDirs": [
     "mods",
     "config/fancymenu/customization",
@@ -19,112 +19,126 @@
       "sha256": "7809cb91ecff50666aa64408277e45121fde8d6fc3db44b70c343ab2e8131fdb",
       "size": 41435,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__4ed_brand_lockup-c92a4ecd.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__4ed_brand_lockup-c92a4ecd.png"
     },
     {
       "path": "config/fancymenu/assets/bg_dark.png",
       "sha256": "39d8a8dcba5627ecf1fff845cfd70b15300954d37c1fccc2feabb34b32dd0c1b",
       "size": 100103,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__bg_dark-99025a9f.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__bg_dark-99025a9f.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_mods_hover.png",
+      "sha256": "fd297a894a7f1ae87893a2e4f8a5ea884371d98d9c83a007cca07dbe426a5295",
+      "size": 3336,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_mods_hover-a379ce8f.png"
+    },
+    {
+      "path": "config/fancymenu/assets/btn_mods_normal.png",
+      "sha256": "9392be2d2499d62d979c5fa5b25ed9dd56a4e9b00e790bc903e231d211be7921",
+      "size": 3166,
+      "policy": "sync",
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_mods_normal-d3c26acc.png"
     },
     {
       "path": "config/fancymenu/assets/btn_mp_hover.png",
       "sha256": "8d48b54b6bede3d2876e4e540181cb03c53625cd69682f59087fef79be0b1c90",
       "size": 5148,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_mp_hover-4320b83c.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_mp_hover-4320b83c.png"
     },
     {
       "path": "config/fancymenu/assets/btn_mp_normal.png",
       "sha256": "d0cc2936bd23a717543a9bc18b8b92fb33f6014bbbac2e79d1ef671248b373d6",
       "size": 4956,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_mp_normal-7092e635.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_mp_normal-7092e635.png"
     },
     {
       "path": "config/fancymenu/assets/btn_opt_hover.png",
       "sha256": "5aa94f61c02cca62347f95ed31fe17cc7223060bcf016b11016789818bbe39de",
       "size": 4112,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_opt_hover-e268c50d.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_opt_hover-e268c50d.png"
     },
     {
       "path": "config/fancymenu/assets/btn_opt_normal.png",
       "sha256": "67c79e2da5c7ba16ceacaa83f6842c6b01b80b88d6bf24d2cdd3c65443c7b2e3",
       "size": 3921,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_opt_normal-0a036fd9.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_opt_normal-0a036fd9.png"
     },
     {
       "path": "config/fancymenu/assets/btn_primary_hover.png",
       "sha256": "66d1e1fed6c74a44b6033804a67f3caee1e4cd91e7a896c9508e34f2a9a8f9ed",
       "size": 6371,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_primary_hover-2f63481b.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_primary_hover-2f63481b.png"
     },
     {
       "path": "config/fancymenu/assets/btn_primary_normal.png",
       "sha256": "534515d345bbc084da3b2458a8201d007fb50b6a3f390a02b235e230a5bfaac6",
       "size": 6505,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_primary_normal-fab292eb.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_primary_normal-fab292eb.png"
     },
     {
       "path": "config/fancymenu/assets/btn_quit_hover.png",
-      "sha256": "2cd59510e242f63281caf1045f132db80806677050af9648986da6f873ab9742",
-      "size": 2835,
+      "sha256": "5c029e0f5d4562469e8c2d204c7f145e5fcd04e10e9187d1791343aad4a7c4bc",
+      "size": 2960,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_quit_hover-a7edd22e.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_quit_hover-a7edd22e.png"
     },
     {
       "path": "config/fancymenu/assets/btn_quit_normal.png",
-      "sha256": "b2e5d68a8b5592d5313635432ba1308c137a16bb71a51af95d5232913d9b5e40",
-      "size": 2570,
+      "sha256": "2841d1e5110002992c5d53313540feabf3e488cbc2f7ddf307bf63e4c3fa31a7",
+      "size": 2744,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_quit_normal-0fe46e42.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_quit_normal-0fe46e42.png"
     },
     {
       "path": "config/fancymenu/assets/btn_sp_hover.png",
       "sha256": "1d8ad20444136cc3693a6da3b0d1399603dfbe5cedf650f53e2cd7bd8369cf56",
       "size": 5432,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_sp_hover-7a279c40.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_sp_hover-7a279c40.png"
     },
     {
       "path": "config/fancymenu/assets/btn_sp_normal.png",
       "sha256": "a4b0d871785ee1dc5be535810aa02a4cecac2f86efac2acc149f8dd29084f0eb",
       "size": 5241,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__assets__btn_sp_normal-d432a1a5.png"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__assets__btn_sp_normal-d432a1a5.png"
     },
     {
       "path": "config/fancymenu/customizablemenus.txt",
       "sha256": "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa",
       "size": 75,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customizablemenus-7ad516ff.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__customizablemenus-7ad516ff.txt"
     },
     {
       "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
       "sha256": "62344e87fcdea0498a4f93535064ebf5c3283bebfadc79782eb8b1d0de21bb4c",
       "size": 4133,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customization__drippy_loading_overlay_layout-032665a6.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__customization__drippy_loading_overlay_layout-032665a6.txt"
     },
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "64ff9b9c4c42eae398f9d35ef429ec4b51e811bc915b790e1a1bbe7088c5ff28",
-      "size": 14845,
+      "sha256": "f96024fa80ff739577e642ac1f91c024b4ed6c59c88dc0b622fc6dfb695eb77d",
+      "size": 15013,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__customization__title_screen_layout-4eda34f1.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__customization__title_screen_layout-4eda34f1.txt"
     },
     {
       "path": "config/fancymenu/options.txt",
       "sha256": "7c09d993238fc2736dcc65dd50a569ee16d1f14e76cff12628a92ce57db0ba14",
       "size": 406,
       "policy": "sync",
-      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.0/config__fancymenu__options-f425543f.txt"
+      "url": "https://github.com/wasdfq/4edstudio-pack/releases/download/pack-2.0.1/config__fancymenu__options-f425543f.txt"
     },
     {
       "path": "mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar",
