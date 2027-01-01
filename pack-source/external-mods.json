@@ -112,6 +112,13 @@
     "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
   },
   {
+    "path": "mods/kotlinforforge-5.14.0-all.jar",
+    "sha256": "129427a4edd2e9863b501ca71b0ced8b3234df3259db97650b17e00e4da04c88",
+    "size": 7545646,
+    "policy": "sync",
+    "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/v0NdfFtE/kotlinforforge-5.14.0-all.jar"
+  },
+  {
     "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
     "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
     "size": 774220,
@@ -187,5 +194,19 @@
     "size": 207659,
     "policy": "sync",
     "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+  },
+  {
+    "path": "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar",
+    "sha256": "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535",
+    "size": 41638430,
+    "policy": "sync",
+    "url": "https://cdn.modrinth.com/data/Cd3DYqzn/versions/izD7dnxq/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar"
+  },
+  {
+    "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+    "sha256": "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1",
+    "size": 68563537,
+    "policy": "sync",
+    "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
   }
 ]
